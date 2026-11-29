@@ -30,7 +30,9 @@ jobs:
 
       # Les fichiers générés vont sur la branche « data », qui ne contient qu'un
       # seul commit, remplacé à chaque passage : l'historique ne grossit pas.
+      # Sauté si ListenBrainz était indisponible : la carte précédente reste en ligne.
       - name: Publish to the data branch
+        if: hashFiles('assets/music.json') != ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -38,4 +40,10 @@ jobs:
           git rm -rq --cached .
           git add -f assets/music-dark.svg assets/music-light.svg assets/music.json
           git commit -q -m "Music card data"
-          git push -q -f origin data
+          # GitHub refuse parfois un push ponctuellement : on réessaie, puis on
+          # laisse tomber sans échec (le passage suivant republiera).
+          for i in 1 2 3; do
+            git push -q -f origin data && exit 0
+            sleep $((i * 10))
+          done
+          echo "::warning::Push vers la branche data refusé, réessai au prochain passage"

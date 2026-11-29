@@ -40,18 +40,33 @@ THEMES = {
 
 
 # ---------------------------------------------------------------- data
+class ApiDown(Exception):
+    """ListenBrainz did not answer properly after every retry."""
+
+
 def get(path):
     req = urllib.request.Request(f"{API}{path}", headers={"User-Agent": "elvalio-profile-card"})
-    for attempt in range(4):
+    last = None
+    for attempt in range(5):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
-                return json.loads(r.read() or b"{}")
+                body = r.read()
+            if not body.strip():
+                raise ValueError("empty response")
+            return json.loads(body)
         except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < 3:
+            last = e
+            if e.code == 429:
                 time.sleep(int(e.headers.get("X-RateLimit-Reset-In", "5")) + 1)
                 continue
-            raise
-    return {}
+            if e.code < 500:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as e:
+            # ValueError covers json.JSONDecodeError: ListenBrainz sometimes
+            # answers with an empty or HTML page when it is overloaded.
+            last = e
+        time.sleep(5 * (attempt + 1))
+    raise ApiDown(f"{path}: {last}")
 
 
 def fetch_listens():
@@ -300,7 +315,12 @@ if __name__ == "__main__":
         fake.sort(key=lambda l: -l["listened_at"])
         write(build(fake))
     else:
-        listens = fetch_listens()
+        try:
+            listens = fetch_listens()
+        except ApiDown as e:
+            # Temporary outage: keep the card already published, don't fail the run.
+            print(f"::warning::ListenBrainz unavailable, card left unchanged ({e})")
+            sys.exit(0)
         d = build(listens)
         write(d)
         print(f"{d['total']} listens, {d['week_n']} this week, ~{d['hours']} h")
