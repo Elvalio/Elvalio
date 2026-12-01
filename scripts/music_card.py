@@ -41,16 +41,23 @@ THEMES = {
 
 # ---------------------------------------------------------------- data
 def get(path):
+    """GET with retries: rate limits, 5xx and network hiccups (connection reset, timeout)."""
     req = urllib.request.Request(f"{API}{path}", headers={"User-Agent": "elvalio-profile-card"})
-    for attempt in range(4):
+    tries = 6
+    for attempt in range(tries):
+        last = attempt == tries - 1
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.loads(r.read() or b"{}")
         except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < 3:
-                time.sleep(int(e.headers.get("X-RateLimit-Reset-In", "5")) + 1)
-                continue
-            raise
+            if last or not (e.code == 429 or e.code >= 500):
+                raise
+            wait = int(e.headers.get("X-RateLimit-Reset-In", "5")) + 1 if e.code == 429 else 5 * 2 ** attempt
+        except (urllib.error.URLError, OSError):  # ConnectionResetError, TimeoutError, DNS...
+            if last:
+                raise
+            wait = 5 * 2 ** attempt
+        time.sleep(wait)
     return {}
 
 
@@ -300,7 +307,16 @@ if __name__ == "__main__":
         fake.sort(key=lambda l: -l["listened_at"])
         write(build(fake))
     else:
-        listens = fetch_listens()
+        try:
+            listens = fetch_listens()
+        except (urllib.error.URLError, OSError) as e:
+            # ListenBrainz unreachable: keep the card already published instead of failing the run
+            # (a failed run means an email every time).
+            print(f"::warning::ListenBrainz unreachable, card left unchanged: {e}")
+            if os.environ.get("GITHUB_OUTPUT"):
+                with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                    f.write("skip=true\n")
+            sys.exit(0)
         d = build(listens)
         write(d)
         print(f"{d['total']} listens, {d['week_n']} this week, ~{d['hours']} h")
