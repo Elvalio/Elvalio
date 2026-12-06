@@ -1,0 +1,285 @@
+{
+ "user": "Elvalio",
+ "updated_at": "2026-12-06T01:01+01:00",
+ "last_played": {
+  "track": "BURNING MAN",
+  "artist": "Laylow"
+ },
+ "top_tracks_all_time": [
+  {
+   "track": "Vizioz (Titre Bonus)",
+   "artist": "Casseurs Flowters",
+   "plays": 76
+  },
+  {
+   "track": "BELLE CHANSON",
+   "artist": "HOUDI",
+   "plays": 66
+  },
+  {
+   "track": "AKANIZER",
+   "artist": "Laylow",
+   "plays": 65
+  },
+  {
+   "track": "Jimmy Punchline",
+   "artist": "Orelsan",
+   "plays": 58
+  },
+  {
+   "track": "Vapo Vapo (Remix)",
+   "artist": "Mandragora",
+   "plays": 47
+  }
+ ],
+ "top_tracks_week": [
+  {
+   "track": "Serpent Lullaby",
+   "artist": "The Brudi Brothers",
+   "plays": 7
+  },
+  {
+   "track": "greed",
+   "artist": "purc",
+   "plays": 7
+  },
+  {
+   "track": "two faced",
+   "artist": "purc",
+   "plays": 5
+  },
+  {
+   "track": "Caisson de basses",
+   "artist": "BES",
+   "plays": 5
+  },
+  {
+   "track": "meaningful love (slowed instrumental)",
+   "artist": "Silo",
+   "plays": 4
+  }
+ ],
+ "top_artists_all_time": [
+  {
+   "artist": "Laylow",
+   "plays": 1320
+  },
+  {
+   "artist": "Orelsan",
+   "plays": 1209
+  },
+  {
+   "artist": "Vald",
+   "plays": 1196
+  },
+  {
+   "artist": "BEN plg",
+   "plays": 473
+  },
+  {
+   "artist": "Dr. Peacock",
+   "plays": 426
+  }
+ ],
+ "heatmap": {
+  "days": [
+   "mon",
+   "tue",
+   "wed",
+   "thu",
+   "fri",
+   "sat",
+   "sun"
+  ],
+  "hours": [
+   [
+    86,
+    37,
+    4,
+    0,
+    1,
+    9,
+    0,
+    52,
+    214,
+    216,
+    227,
+    337,
+    163,
+    221,
+    227,
+    280,
+    312,
+    367,
+    222,
+    169,
+    275,
+    240,
+    185,
+    189
+   ],
+   [
+    105,
+    42,
+    24,
+    14,
+    17,
+    16,
+    16,
+    51,
+    214,
+    249,
+    216,
+    287,
+    213,
+    276,
+    318,
+    360,
+    277,
+    285,
+    161,
+    162,
+    141,
+    165,
+    124,
+    145
+   ],
+   [
+    107,
+    56,
+    16,
+    20,
+    15,
+    15,
+    14,
+    77,
+    188,
+    232,
+    245,
+    266,
+    189,
+    243,
+    335,
+    310,
+    305,
+    315,
+    212,
+    122,
+    193,
+    192,
+    150,
+    197
+   ],
+   [
+    108,
+    47,
+    25,
+    12,
+    9,
+    0,
+    9,
+    65,
+    230,
+    313,
+    312,
+    309,
+    211,
+    312,
+    367,
+    365,
+    325,
+    282,
+    227,
+    199,
+    243,
+    227,
+    213,
+    109
+   ],
+   [
+    50,
+    25,
+    19,
+    13,
+    19,
+    17,
+    20,
+    44,
+    159,
+    211,
+    274,
+    308,
+    236,
+    273,
+    332,
+    262,
+    314,
+    265,
+    277,
+    191,
+    140,
+    83,
+    161,
+    176
+   ],
+   [
+    116,
+    65,
+    40,
+    32,
+    17,
+    6,
+    0,
+    25,
+    25,
+    42,
+    115,
+    196,
+    147,
+    205,
+    262,
+    225,
+    214,
+    155,
+    233,
+    174,
+    238,
+    235,
+    188,
+    168
+   ],
+   [
+    197,
+    122,
+    82,
+    90,
+    73,
+    46,
+    45,
+    39,
+    46,
+    56,
+    84,
+    227,
+    160,
+    218,
+    333,
+    231,
+    188,
+    229,
+    270,
+    169,
+    240,
+    206,
+    85,
+    104
+   ]
+  ]
+ },
+ "totals": {
+  "listens": 26976,
+  "hours_played": 1518,
+  "hours_estimated": true,
+  "listens_this_week": 398
+ }
+}
