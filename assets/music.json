@@ -1,0 +1,285 @@
+{
+ "user": "Elvalio",
+ "updated_at": "2026-12-12T22:36+01:00",
+ "last_played": {
+  "track": "Polyphia - Ego Death feat. Steve Vai (Official Music Video)",
+  "artist": "Polyphia"
+ },
+ "top_tracks_all_time": [
+  {
+   "track": "Vizioz (Titre Bonus)",
+   "artist": "Casseurs Flowters",
+   "plays": 77
+  },
+  {
+   "track": "AKANIZER",
+   "artist": "Laylow",
+   "plays": 66
+  },
+  {
+   "track": "BELLE CHANSON",
+   "artist": "HOUDI",
+   "plays": 66
+  },
+  {
+   "track": "Jimmy Punchline",
+   "artist": "Orelsan",
+   "plays": 59
+  },
+  {
+   "track": "Vapo Vapo (Remix)",
+   "artist": "Mandragora",
+   "plays": 47
+  }
+ ],
+ "top_tracks_week": [
+  {
+   "track": "Serpent Lullaby",
+   "artist": "The Brudi Brothers",
+   "plays": 5
+  },
+  {
+   "track": "BURNING MAN",
+   "artist": "Laylow",
+   "plays": 4
+  },
+  {
+   "track": "greed",
+   "artist": "purc",
+   "plays": 4
+  },
+  {
+   "track": "two faced",
+   "artist": "purc",
+   "plays": 3
+  },
+  {
+   "track": "Metafion (feat. Suik'On Blaz AD)",
+   "artist": "Vald",
+   "plays": 2
+  }
+ ],
+ "top_artists_all_time": [
+  {
+   "artist": "Laylow",
+   "plays": 1354
+  },
+  {
+   "artist": "Orelsan",
+   "plays": 1214
+  },
+  {
+   "artist": "Vald",
+   "plays": 1204
+  },
+  {
+   "artist": "BEN plg",
+   "plays": 473
+  },
+  {
+   "artist": "Dr. Peacock",
+   "plays": 426
+  }
+ ],
+ "heatmap": {
+  "days": [
+   "mon",
+   "tue",
+   "wed",
+   "thu",
+   "fri",
+   "sat",
+   "sun"
+  ],
+  "hours": [
+   [
+    86,
+    37,
+    4,
+    0,
+    1,
+    9,
+    0,
+    52,
+    214,
+    230,
+    227,
+    337,
+    163,
+    224,
+    235,
+    280,
+    312,
+    367,
+    222,
+    169,
+    275,
+    240,
+    185,
+    189
+   ],
+   [
+    105,
+    42,
+    24,
+    14,
+    17,
+    16,
+    16,
+    51,
+    214,
+    249,
+    216,
+    299,
+    216,
+    276,
+    326,
+    366,
+    277,
+    285,
+    161,
+    168,
+    141,
+    165,
+    124,
+    145
+   ],
+   [
+    107,
+    56,
+    16,
+    20,
+    15,
+    15,
+    14,
+    77,
+    188,
+    232,
+    245,
+    280,
+    195,
+    260,
+    348,
+    324,
+    314,
+    315,
+    212,
+    122,
+    193,
+    192,
+    150,
+    197
+   ],
+   [
+    109,
+    47,
+    25,
+    12,
+    9,
+    0,
+    9,
+    65,
+    230,
+    313,
+    312,
+    317,
+    215,
+    316,
+    382,
+    375,
+    325,
+    282,
+    227,
+    199,
+    243,
+    227,
+    219,
+    109
+   ],
+   [
+    50,
+    25,
+    19,
+    13,
+    19,
+    17,
+    20,
+    46,
+    169,
+    211,
+    274,
+    308,
+    236,
+    282,
+    339,
+    269,
+    331,
+    272,
+    277,
+    191,
+    140,
+    83,
+    161,
+    181
+   ],
+   [
+    120,
+    65,
+    40,
+    32,
+    17,
+    6,
+    0,
+    25,
+    25,
+    42,
+    115,
+    196,
+    147,
+    208,
+    262,
+    228,
+    218,
+    158,
+    236,
+    174,
+    250,
+    235,
+    188,
+    168
+   ],
+   [
+    197,
+    122,
+    82,
+    90,
+    73,
+    46,
+    45,
+    39,
+    46,
+    56,
+    90,
+    227,
+    160,
+    218,
+    333,
+    231,
+    188,
+    230,
+    270,
+    180,
+    243,
+    206,
+    85,
+    104
+   ]
+  ]
+ },
+ "totals": {
+  "listens": 27274,
+  "hours_played": 1534,
+  "hours_estimated": true,
+  "listens_this_week": 298
+ }
+}
