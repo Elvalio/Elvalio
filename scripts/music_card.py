@@ -57,6 +57,10 @@ def get(path):
             if last:
                 raise
             wait = 5 * 2 ** attempt
+        except json.JSONDecodeError:  # empty/garbled body: transient server hiccup
+            if last:
+                raise
+            wait = 5 * 2 ** attempt
         time.sleep(wait)
     return {}
 
@@ -309,7 +313,7 @@ if __name__ == "__main__":
     else:
         try:
             listens = fetch_listens()
-        except (urllib.error.URLError, OSError) as e:
+        except (urllib.error.URLError, OSError, json.JSONDecodeError) as e:
             # ListenBrainz unreachable: keep the card already published instead of failing the run
             # (a failed run means an email every time).
             print(f"::warning::ListenBrainz unreachable, card left unchanged: {e}")
