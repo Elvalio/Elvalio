@@ -5,6 +5,7 @@ Stdlib only, so the GitHub Action needs no install step.
 """
 import base64
 import html
+import http.client
 import json
 import os
 import sys
@@ -41,7 +42,7 @@ THEMES = {
 
 # ---------------------------------------------------------------- data
 def get(path):
-    """GET with retries: rate limits, 5xx and network hiccups (connection reset, timeout)."""
+    """GET with retries: rate limits, 5xx and network hiccups (connection reset, timeout, truncated body)."""
     req = urllib.request.Request(f"{API}{path}", headers={"User-Agent": "elvalio-profile-card"})
     tries = 6
     for attempt in range(tries):
@@ -53,7 +54,7 @@ def get(path):
             if last or not (e.code == 429 or e.code >= 500):
                 raise
             wait = int(e.headers.get("X-RateLimit-Reset-In", "5")) + 1 if e.code == 429 else 5 * 2 ** attempt
-        except (urllib.error.URLError, OSError):  # ConnectionResetError, TimeoutError, DNS...
+        except (urllib.error.URLError, OSError, http.client.HTTPException):  # ConnectionResetError, TimeoutError, DNS, IncompleteRead...
             if last:
                 raise
             wait = 5 * 2 ** attempt
