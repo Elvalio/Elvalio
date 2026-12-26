@@ -1,0 +1,285 @@
+{
+ "user": "Elvalio",
+ "updated_at": "2026-12-26T21:32+01:00",
+ "last_played": {
+  "track": "LIKE IT LIKE",
+  "artist": "KBSNK"
+ },
+ "top_tracks_all_time": [
+  {
+   "track": "Vizioz (Titre Bonus)",
+   "artist": "Casseurs Flowters",
+   "plays": 77
+  },
+  {
+   "track": "AKANIZER",
+   "artist": "Laylow",
+   "plays": 67
+  },
+  {
+   "track": "BELLE CHANSON",
+   "artist": "HOUDI",
+   "plays": 66
+  },
+  {
+   "track": "Jimmy Punchline",
+   "artist": "Orelsan",
+   "plays": 59
+  },
+  {
+   "track": "UN RÊVE ÉTRANGE",
+   "artist": "Laylow",
+   "plays": 48
+  }
+ ],
+ "top_tracks_week": [
+  {
+   "track": "Galérien",
+   "artist": "San-Nom",
+   "plays": 3
+  },
+  {
+   "track": "G-Wagon",
+   "artist": "Mister V",
+   "plays": 3
+  },
+  {
+   "track": "Charm",
+   "artist": "Moe Shop",
+   "plays": 2
+  },
+  {
+   "track": "UN CHASSÉ DANS SA GUEULE",
+   "artist": "Tootsi",
+   "plays": 2
+  },
+  {
+   "track": "New Level",
+   "artist": "Lefa",
+   "plays": 2
+  }
+ ],
+ "top_artists_all_time": [
+  {
+   "artist": "Laylow",
+   "plays": 1398
+  },
+  {
+   "artist": "Orelsan",
+   "plays": 1228
+  },
+  {
+   "artist": "Vald",
+   "plays": 1225
+  },
+  {
+   "artist": "BEN plg",
+   "plays": 483
+  },
+  {
+   "artist": "Dr. Peacock",
+   "plays": 426
+  }
+ ],
+ "heatmap": {
+  "days": [
+   "mon",
+   "tue",
+   "wed",
+   "thu",
+   "fri",
+   "sat",
+   "sun"
+  ],
+  "hours": [
+   [
+    89,
+    37,
+    4,
+    0,
+    1,
+    9,
+    0,
+    52,
+    214,
+    230,
+    227,
+    337,
+    170,
+    240,
+    252,
+    282,
+    322,
+    381,
+    227,
+    170,
+    287,
+    252,
+    195,
+    215
+   ],
+   [
+    115,
+    42,
+    24,
+    14,
+    17,
+    16,
+    16,
+    51,
+    214,
+    262,
+    216,
+    299,
+    220,
+    284,
+    342,
+    377,
+    283,
+    297,
+    168,
+    168,
+    141,
+    165,
+    128,
+    145
+   ],
+   [
+    110,
+    56,
+    16,
+    20,
+    15,
+    15,
+    14,
+    86,
+    199,
+    236,
+    247,
+    293,
+    202,
+    269,
+    362,
+    331,
+    314,
+    322,
+    214,
+    122,
+    193,
+    192,
+    150,
+    210
+   ],
+   [
+    122,
+    49,
+    25,
+    12,
+    9,
+    0,
+    9,
+    65,
+    230,
+    313,
+    312,
+    317,
+    216,
+    316,
+    390,
+    378,
+    325,
+    282,
+    227,
+    208,
+    243,
+    240,
+    225,
+    114
+   ],
+   [
+    62,
+    36,
+    19,
+    13,
+    19,
+    17,
+    20,
+    46,
+    174,
+    225,
+    274,
+    308,
+    236,
+    282,
+    341,
+    277,
+    332,
+    273,
+    277,
+    192,
+    140,
+    83,
+    162,
+    181
+   ],
+   [
+    120,
+    65,
+    40,
+    32,
+    17,
+    6,
+    0,
+    25,
+    25,
+    42,
+    115,
+    200,
+    147,
+    208,
+    262,
+    230,
+    222,
+    158,
+    240,
+    186,
+    257,
+    239,
+    192,
+    168
+   ],
+   [
+    197,
+    122,
+    82,
+    90,
+    73,
+    46,
+    58,
+    41,
+    54,
+    75,
+    107,
+    232,
+    160,
+    218,
+    337,
+    247,
+    195,
+    245,
+    289,
+    182,
+    246,
+    223,
+    105,
+    116
+   ]
+  ]
+ },
+ "totals": {
+  "listens": 27937,
+  "hours_played": 1568,
+  "hours_estimated": true,
+  "listens_this_week": 195
+ }
+}
